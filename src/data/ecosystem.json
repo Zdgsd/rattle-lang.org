@@ -951,11 +951,11 @@
     "title": "openrattleorg/rattle",
     "url": "https://github.com/openrattleorg/rattle",
     "category": "tools",
-    "author": "Sadok Bouzayen (@Zdgsd) & Contributors",
+    "author": "Open Rattle (@openrattleorg) & Contributors",
     "date": "2026-12-27",
     "tag": "Community Fork",
     "status": "tooling",
-    "description": "Community fork of anthropics/rattle (not affiliated with Anthropic) that keeps a declared answer key in the loop: tools/check.py re-checks every PR in CI and MISTAKES.yaml records learned constraints. Hosts the contract-mutation experiments below."
+    "description": "Community fork of anthropics/rattle (not affiliated with Anthropic) that keeps a declared answer key in the loop: tools/check.py re-checks every PR in CI and MISTAKES.yaml records learned constraints."
   },
   {
     "title": "Zdgsd/rattle-pm (contract-mutate-rt)",
@@ -965,6 +965,6 @@
     "date": "2026-12-27",
     "tag": "Mutation Testing",
     "status": "tooling",
-    "description": "Contract mutation testing for Rattle: drops or falsifies each requires/ensures clause, rebuilds with Bazel, and records whether the proof still holds. 288 mutants across 6 crates at a pinned revision; survivors are structural redundancies the contract does not actually constrain. Exports a v0.4 coverage report (saromanov/rattle-coverage)."
+    "description": "Lockfile-first Rattle package manager prototype (rattle-pm) and contract mutation tester (contract-mutate-rt): drops or falsifies requires/ensures clauses, rebuilds with Bazel, and records whether proofs still hold (288 mutants across 6 crates at a pinned revision; exports v0.4 coverage reports)."
   }
 ]
